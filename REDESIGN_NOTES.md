@@ -96,6 +96,20 @@ Ads-managed Tag Manager account, then send the G- measurement ID.
   - Repeat clients: both individuals and businesses; invoices provided; insurance in place ($1M/$2M GL).
     COI-on-request not explicitly confirmed — ask before writing it.
 - Owner accepted the 15 Stage-2 decisions (answered the questions as the go-ahead). Stage 3 started 2026-12-15.
+- 2026-12-16 Stage 3 answers:
+  1. Positioning APPROVED: "Honest prices. Meticulous work. No surprises."
+  2. Gallery slugs: RENAME to service slugs + permanent (301/308) redirects from old `/gallery/<old>` (table in stage-3 page).
+  3. City pages: explained to owner; awaiting confirmation of the 10 cities + cities NOT served + where most jobs are.
+  4. About: owners prefer NOT to appear personally for now — no names, photos or bio of people on the site.
+     About = company-focused (how we work, insurance, areas). The owner is also the craftsman → "owner-operated" is true.
+     Google review texts mention "Al" (public on Google); asked owner whether to show such reviews verbatim or pick others.
+  5. Return visit after a problem: do NOT mention on the site at all.
+  6. COI: owner has an ACORD 25 certificate (Simply Business / Spinnaker Insurance, CGL occurrence, policy period 2026-09-14 → 2027-09-14;
+     $1M each occurrence, $2M general aggregate, $2M products-completed ops, $1M personal & adv injury). No auto / workers comp / umbrella on it.
+     OK copy: "Certificate of insurance available on request". Never publish the certificate itself or the street address on it.
+     Insurance claims on the site must be re-checked after 2027-09-14 (renewal).
+  7. CSLB licensing/advertising rules: owner doesn't know → keep wording conservative; owner to verify before launch
+     (esp. roof/large jobs). Pre-launch TODO.
 
 ## Next
-- Owner's go for Stage 2 (research of reference sites); owner to create GA4 property and send Measurement ID.
+- Owner: confirm city list (Q3) and the "Al" in reviews question. Then Stage 4 (design system + 2 hero variants).
