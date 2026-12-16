@@ -53,6 +53,15 @@ separate path for property managers/commercial; no popups.
 Open questions to owner: written estimate before work? "on my way" texts? any workmanship warranty? does (949) 383-6108 receive SMS?
 property-manager specifics (invoicing, recurring work, COI on request)?
 
+### 2026-12-15 — Stage 3 draft (awaiting owner answers)
+Page: https://claude.ai/artifact/7ZCNkaA4hRQKMhRADzwcaj (source `_audit/stage3/index.html`).
+Proposed: positioning "Honest prices. Meticulous work. No surprises." (from real Google review themes) + 2 alternatives;
+~45 pages: /services + 12 /services/<slug>, /gallery + 12 categories (renamed slugs, 301 from old), /about, /service-areas + 10 cities,
+/property-managers, /faq, /contact, /privacy; form 4 required fields (name, phone, service, city/ZIP), email optional;
+mobile sticky Call/Text/Estimate; 13-block home wireframe. Flagged CSLB licensing/advertising rules for owner to verify.
+GA4: owner is setting it up through the existing Google tag (GT-573JLQ78 container with AW-17999843147); asked to upgrade the
+Ads-managed Tag Manager account, then send the G- measurement ID.
+
 ## Decisions
 - 2026-12-15 Owner: hero, service-card and gallery-cover images are MOSTLY AI-generated → redesign uses only
   real work photos from E:\ALTEK PRO\Photos\Gallery for anything presented as "our work". Generated images,
@@ -72,6 +81,16 @@ property-manager specifics (invoicing, recurring work, COI on request)?
   paraphrased, not verbatim (e.g. C. Edward Buffington) and some names can't be verified — use only live Google
   Places reviews (verbatim, with links) + Yelp link.
 - Service areas: owner wants all nearby cities to Irvine, prioritizing affluent ones. Proposed list to confirm in Stage 3.
+- 2026-12-15 Owner answers after Stage 2 (allowed claims & exact meaning):
+  - Estimate: itemized estimate in writing ON REQUEST, sent by text/email (labor items, price per item, materials if needed).
+    OK copy: "Itemized written estimate on request". NOT: "always", "binding", "fixed price".
+  - Visit confirmation: ALWAYS confirm before the visit (day before, or the evening before for morning jobs). OK copy: "We confirm every visit".
+  - Warranty: NO formal warranty/guarantee. Never write "warranty", "guarantee", "guaranteed". Allowed idea: if a problem shows up
+    after our work, we can come back to check it (whether free is NOT confirmed — don't say free).
+  - (949) 383-6108 receives SMS → "Text Us a Photo" CTA is OK (sms: link).
+  - Repeat clients: both individuals and businesses; invoices provided; insurance in place ($1M/$2M GL).
+    COI-on-request not explicitly confirmed — ask before writing it.
+- Owner accepted the 15 Stage-2 decisions (answered the questions as the go-ahead). Stage 3 started 2026-12-15.
 
 ## Next
 - Owner's go for Stage 2 (research of reference sites); owner to create GA4 property and send Measurement ID.
