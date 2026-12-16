@@ -118,7 +118,8 @@ Ads-managed Tag Manager account, then send the G- measurement ID.
   Owner's stats show ~330 jobs total across ~40 cities — candidate for a real counter ("300+ jobs") ONLY after owner confirms
   the number and the time period.
 - 2026-12-16 Reviews: show Google reviews verbatim INCLUDING ones that mention "Al" (owner's choice).
-- Stage 3 complete (pending only the counter question).
+- 2026-12-16 Owner: do NOT show a jobs counter ("300+ jobs" feels too small). No job/client counts anywhere; no animated counters except other real numbers owner approves (e.g. insurance $1M/$2M is text, not a counter).
+- Stage 3 complete.
 
 ## Next
 - Stage 4: design system + 2 hero variants of the home page in Vercel Preview — after owner's go.
