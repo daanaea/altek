@@ -65,7 +65,7 @@ Ads-managed Tag Manager account, then send the G- measurement ID.
 - 2026-12-16 GA4 LIVE: measurement ID `G-2C3S22YQ8T` (stream "ALTEK PRO Website", stream id 16560751864), delivered through the
   existing Google tag (container GT-573JLQ78, loaded via gtag/js?id=AW-17999843147). Verified: live site sends g/collect hits with
   tid=G-2C3S22YQ8T plus Google Ads hits. No code change was needed. In redesign: keep the same gtag snippet (AW id); optionally add
-  explicit `gtag('config','G-2C3S22YQ8T')`; add GA4 events for call/text/form. 2026-12-16 GA4 linked to Google Ads account 222-517-7095 (personalized ads ON, auto-tagging ON). Do NOT import GA4 conversions into Ads (would double-count call/form conversions already tracked by AW tag).
+  explicit `gtag('config','G-2C3S22YQ8T')`; add GA4 events for call/text/form. 2026-12-16 GA4 linked to the Google Ads account (personalized ads ON, auto-tagging ON). Do NOT import GA4 conversions into Ads (would double-count call/form conversions already tracked by AW tag).
 
 ## Decisions
 - 2026-12-15 Owner: hero, service-card and gallery-cover images are MOSTLY AI-generated → redesign uses only
