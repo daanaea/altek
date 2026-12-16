@@ -38,3 +38,5 @@ next-env.d.ts
 # backup files
 *.backup.tsx
 *-backup.tsx
+# redesign audit screenshots/reports (local only)
+_audit/
