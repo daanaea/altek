@@ -22,4 +22,4 @@ No PII or sensitive data is collected. Events track user interactions only.
 Resend for email routing to info@altek-pro.com (Zoho mailbox).
 Vercel for deployment.
 Cloudflare for domain hosting.
-[Google Sheet](https://docs.google.com/spreadsheets/d/1dW6j3DAtDVnf5wSLsdaE9HibJH2RGduhW3oqum02Ols/edit?usp=sharing) for keeping records.
+Google Sheet (private, link kept out of the repo) for keeping lead records.
