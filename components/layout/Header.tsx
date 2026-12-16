@@ -1,106 +1,175 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
 import { track } from "@vercel/analytics";
+import { LuMenu, LuPhone, LuX } from "react-icons/lu";
+import { SITE } from "@/lib/site";
+
+const NAV = [
+  { href: "/#services", label: "Services" },
+  { href: "/gallery", label: "Our Work" },
+  { href: "/#process", label: "How It Works" },
+  { href: "/#areas", label: "Service Areas" },
+  { href: "/#faq", label: "FAQ" },
+];
+
+/**
+ * Pages whose first screen is a full-bleed dark photo: the header starts
+ * transparent there and turns solid on scroll. Everywhere else it is solid.
+ */
+const DARK_HERO_PATHS = new Set(["/"]);
 
 export default function Header() {
   const pathname = usePathname();
-  const router = useRouter();
+  const [scrolled, setScrolled] = useState(false);
+  const [open, setOpen] = useState(false);
 
-  const goToSection = (sectionId: string) => {
-    if (pathname === "/") {
-      const element = document.getElementById(sectionId);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
-      if (element) {
-        element.scrollIntoView({
-          behavior: "smooth",
-          block: "start",
-        });
-      }
+  useEffect(() => setOpen(false), [pathname]);
 
-      return;
-    }
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [open]);
 
-    router.push(`/#${sectionId}`);
-  };
+  const transparent = DARK_HERO_PATHS.has(pathname) && !scrolled && !open;
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-slate-200 bg-white shadow-sm">
-      <div className="w-full px-4 sm:px-6 lg:px-8">
-        <div className="flex h-20 items-center justify-between">
-          {/* Logo */}
-          <Link
-            href="/"
-            className="shrink-0"
-            aria-label="Go to Altek Pro homepage"
+    <header
+      className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
+        transparent
+          ? "bg-transparent"
+          : "border-b border-navy-100 bg-white/95 shadow-[0_1px_0_rgba(15,26,38,0.03)] backdrop-blur"
+      }`}
+    >
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-btn focus:bg-white focus:px-4 focus:py-2 focus:text-navy-900"
+      >
+        Skip to content
+      </a>
+
+      <div className="mx-auto flex h-20 w-full max-w-site items-center justify-between gap-6 px-5 sm:px-8 lg:px-10">
+        <Link href="/" aria-label="Altek Pro — home" className="shrink-0">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/altek_pro_logo.svg"
+            alt="Altek Pro"
+            width={715}
+            height={196}
+            className={`h-11 w-auto transition sm:h-12 ${transparent ? "brightness-0 invert" : ""}`}
+          />
+        </Link>
+
+        <nav aria-label="Main" className="hidden items-center gap-1 xl:flex">
+          {NAV.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className={`rounded-lg px-3 py-2 text-[15px] font-medium transition ${
+                transparent ? "text-white/90 hover:text-white" : "text-navy-800 hover:text-ink"
+              }`}
+            >
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+
+        <div className="flex items-center gap-2 sm:gap-3">
+          <a
+            href={SITE.phoneHref}
+            onClick={() => track("call_click", { location: "header" })}
+            className={`hidden items-center gap-2 rounded-btn px-3 py-2 text-[15px] font-semibold tabular-nums transition md:inline-flex ${
+              transparent ? "text-white hover:bg-white/10" : "text-navy-800 hover:bg-navy-50"
+            }`}
           >
-            <img
-              src="/altek_pro_logo.svg"
-              alt="Altek Pro"
-              className="h-12 w-auto sm:h-14 lg:h-16"
-            />
+            <LuPhone aria-hidden className="h-4 w-4" />
+            {SITE.phoneDisplay}
+          </a>
+
+          <Link
+            href="/#contact"
+            onClick={() => track("request_job_click", { location: "header" })}
+            className="hidden h-11 items-center rounded-btn bg-ember-500 px-5 text-[15px] font-semibold text-navy-950 transition hover:bg-ember-400 sm:inline-flex"
+          >
+            Get a Free Estimate
           </Link>
 
-          {/* Desktop navigation */}
-          <nav className="hidden items-center gap-7 lg:flex">
-            <button
-              type="button"
-              onClick={() => goToSection("services")}
-              className="text-base font-medium text-slate-700 transition hover:text-slate-950"
-            >
-              Services
-            </button>
+          <a
+            href={SITE.phoneHref}
+            onClick={() => track("call_click", { location: "header_mobile" })}
+            aria-label={`Call ${SITE.phoneDisplay}`}
+            className={`inline-flex h-11 w-11 items-center justify-center rounded-btn md:hidden ${
+              transparent ? "bg-white/10 text-white" : "bg-navy-50 text-navy-800"
+            }`}
+          >
+            <LuPhone aria-hidden className="h-5 w-5" />
+          </a>
 
-            <Link
-              href="/gallery"
-              className="text-base font-medium text-slate-700 transition hover:text-slate-950"
-            >
-              Gallery
-            </Link>
-
-            <a
-              href="tel:+19493836108"
-              onClick={() => track("call_click", { location: "header" })}
-              className="rounded-2xl border border-slate-300 px-5 py-2.5 text-lg font-semibold text-slate-800 transition hover:bg-slate-50"
-            >
-              (949) 383 6108
-            </a>
-
-            <button
-              type="button"
-              onClick={() => {
-                track("request_job_click", { location: "header" });
-                goToSection("contact");
-              }}
-              className="rounded-2xl bg-slate-950 px-6 py-2.5 text-lg font-semibold text-white transition hover:bg-slate-800"
-            >
-              Request a Job
-            </button>
-          </nav>
-
-          {/* Mobile navigation */}
-          <div className="flex items-center gap-2 lg:hidden">
-            <Link
-              href="/gallery"
-              className="rounded-lg border border-slate-300 px-2.5 py-2 text-[13px] font-semibold text-slate-800 transition hover:bg-slate-50 min-[390px]:px-3 min-[390px]:text-sm"
-            >
-              Gallery
-            </Link>
-
-            <button
-              type="button"
-              onClick={() => {
-                track("request_job_click", { location: "header" });
-                goToSection("contact");
-              }}
-              className="whitespace-nowrap rounded-lg bg-slate-950 px-2.5 py-2 text-[13px] font-semibold text-white transition hover:bg-slate-800 min-[390px]:px-3 min-[390px]:text-sm"
-            >
-              Request a Job
-            </button>
-          </div>
+          <button
+            type="button"
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            aria-label={open ? "Close menu" : "Open menu"}
+            onClick={() => setOpen((v) => !v)}
+            className={`inline-flex h-11 w-11 items-center justify-center rounded-btn xl:hidden ${
+              transparent ? "bg-white/10 text-white" : "bg-navy-50 text-navy-800"
+            }`}
+          >
+            {open ? <LuX aria-hidden className="h-5 w-5" /> : <LuMenu aria-hidden className="h-5 w-5" />}
+          </button>
         </div>
       </div>
+
+      {open && (
+        <div
+          id="mobile-menu"
+          className="fixed inset-x-0 bottom-0 top-20 overflow-y-auto border-t border-navy-100 bg-white xl:hidden"
+        >
+          <nav aria-label="Mobile" className="mx-auto flex max-w-site flex-col px-5 py-6 sm:px-8">
+            {NAV.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                onClick={() => setOpen(false)}
+                className="border-b border-navy-100 py-4 font-display text-2xl text-ink"
+              >
+                {item.label}
+              </Link>
+            ))}
+            <div className="mt-8 grid gap-3">
+              <Link
+                href="/#contact"
+                onClick={() => {
+                  track("request_job_click", { location: "mobile_menu" });
+                  setOpen(false);
+                }}
+                className="inline-flex h-14 items-center justify-center rounded-btn bg-ember-500 text-base font-semibold text-navy-950"
+              >
+                Get a Free Estimate
+              </Link>
+              <a
+                href={SITE.phoneHref}
+                onClick={() => track("call_click", { location: "mobile_menu" })}
+                className="inline-flex h-14 items-center justify-center gap-2 rounded-btn border border-navy-200 text-base font-semibold text-navy-800"
+              >
+                <LuPhone aria-hidden className="h-5 w-5" /> {SITE.phoneDisplay}
+              </a>
+              <p className="pt-2 text-center text-small text-muted">{SITE.hours}</p>
+            </div>
+          </nav>
+        </div>
+      )}
     </header>
   );
 }

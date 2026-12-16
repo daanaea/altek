@@ -663,7 +663,7 @@ export default function ContactForm() {
           type="submit"
           size="lg"
           disabled={status === 'loading' || uploadingPhotos}
-          className="min-h-14 w-full rounded-xl bg-orange-500 font-semibold text-white shadow-[0_10px_24px_rgba(249,115,22,0.22)] transition duration-200 hover:-translate-y-0.5 hover:bg-orange-600 hover:shadow-[0_14px_30px_rgba(249,115,22,0.3)] disabled:translate-y-0 disabled:cursor-not-allowed disabled:opacity-60"
+          className="min-h-14 w-full rounded-btn bg-ember-500 font-semibold text-navy-950 shadow-[0_8px_20px_-8px_rgba(247,100,26,0.6)] transition duration-200 hover:-translate-y-0.5 hover:bg-ember-400 disabled:translate-y-0 disabled:cursor-not-allowed disabled:opacity-60"
         >
           {status === 'loading' ? 'Sending...' : 'Request a Job'}
         </Button>

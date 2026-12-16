@@ -104,7 +104,7 @@ Ads-managed Tag Manager account, then send the G- measurement ID.
      About = company-focused (how we work, insurance, areas). The owner is also the craftsman → "owner-operated" is true.
      Google review texts mention "Al" (public on Google); asked owner whether to show such reviews verbatim or pick others.
   5. Return visit after a problem: do NOT mention on the site at all.
-  6. COI: owner has an ACORD 25 certificate (Simply Business / Spinnaker Insurance, CGL occurrence, policy period 2026-09-14 → 2027-09-14;
+  6. COI: owner has an ACORD 25 certificate (CGL occurrence, policy period 2026-09-14 → 2027-09-14;
      $1M each occurrence, $2M general aggregate, $2M products-completed ops, $1M personal & adv injury). No auto / workers comp / umbrella on it.
      OK copy: "Certificate of insurance available on request". Never publish the certificate itself or the street address on it.
      Insurance claims on the site must be re-checked after 2027-09-14 (renewal).
@@ -115,11 +115,25 @@ Ads-managed Tag Manager account, then send the G- measurement ID.
   Coto de Caza + Trabuco Canyon (highest average ticket), Newport Beach, Laguna Niguel, Costa Mesa, Rancho Santa Margarita, Dana Point.
   Owner travels to practically all of Orange County; far cities depend on job size → copy: serve all of OC, farther cities "call or text us
   about your project". Tustin, Ladera Ranch, Huntington Beach etc. go to the general list only.
-  Owner's stats show ~330 jobs total across ~40 cities — candidate for a real counter ("300+ jobs") ONLY after owner confirms
-  the number and the time period.
 - 2026-12-16 Reviews: show Google reviews verbatim INCLUDING ones that mention "Al" (owner's choice).
 - 2026-12-16 Owner: do NOT show a jobs counter ("300+ jobs" feels too small). No job/client counts anywhere; no animated counters except other real numbers owner approves (e.g. insurance $1M/$2M is text, not a counter).
 - Stage 3 complete.
+- 2026-12-16 Stage 4 (design system + home page, 2 hero variants):
+  - Tokens in tailwind.config.ts: navy 50–950 (logo #244567 = navy-700), ember (logo #F7641A = ember-500; ember-700 #C2410C for orange
+    text on light), sand neutrals, ink/muted. Primary button = orange fill + navy-950 text (5.4:1; white on brand orange fails AA).
+    Fonts: Fraunces (display, --font-display) + Inter (body). Type scale: display / h2 / h3 / lead / body / small. Radii card/btn, shadows card/lift/bar.
+  - New components: components/site (Button, TrackedLink, Container, SectionHeading, MobileActionBar), new Header (transparent over
+    dark hero on "/", mobile menu) and Footer (NAP w/o street address, email, hours, insurance). Home blocks in components/home/*.
+  - Home = HeroA (full-bleed photo). /preview/hero-b = HeroB (split + mosaic), noindex; preview-only A/B switch (hidden when VERCEL_ENV=production).
+  - Photos: 22 real job photos copied from E: (read-only) → assets/home/*.webp, EXIF/GPS stripped, house-number plaque blurred on the
+    hero photo. cover.* files on E: look AI-generated → NOT used. Cities for project cards unknown → type only (ask owner).
+  - Google tag (AW + GA4) now loads only when NODE_ENV=production and VERCEL_ENV!=preview → production unchanged, preview clicks
+    don't create fake conversions. Verified locally: gtag loads, GA4 G-2C3S22YQ8T hits, call conversion nqbZCNGfjqgcEMue_4ZD fires on tel click.
+  - ContactForm unchanged except submit button colors (contrast). Form conversion code untouched.
+  - All home copy is DRAFT → goes to owner as a table in Stage 6. Flag: form success text says "reply within 24 hours" (not confirmed).
+  - Roof card kept, wording neutral — owner still to check CSLB rules before launch.
 
 ## Next
-- Stage 4: design system + 2 hero variants of the home page in Vercel Preview — after owner's go.
+- Owner picks Hero A or B (and comments on the design). Then remove the unused variant and /preview/hero-b.
+- Stage 5: animations (Framer Motion), before/after polish, gallery masonry + lightbox.
+- Ask owner: cities for project photos; whether "reply within 24 hours" is OK.

@@ -1,17 +1,25 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Inter, Montserrat } from "next/font/google";
+import { Fraunces, Inter, Montserrat } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SITE_URL } from "@/lib/constants";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PhoneClickTracking from "@/components/PhoneClickTracking";
+import MobileActionBar from "@/components/site/MobileActionBar";
 import "./globals.css";
 
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
   display: "swap",
+});
+
+const fraunces = Fraunces({
+  subsets: ["latin"],
+  variable: "--font-display",
+  display: "swap",
+  axes: ["opsz", "SOFT"],
 });
 
 const montserrat = Montserrat({
@@ -101,6 +109,12 @@ export const metadata: Metadata = {
   },
 };
 
+// Google Ads / GA4 tag: loads on production exactly as before.
+// It is skipped on Vercel Preview builds and in local dev, so test clicks
+// on preview links never count as real Ads conversions.
+const LOAD_GOOGLE_TAG =
+  process.env.NODE_ENV === "production" && process.env.VERCEL_ENV !== "preview";
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -109,29 +123,35 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body
-        className={`${inter.variable} ${montserrat.variable} font-sans antialiased`}
+        className={`${inter.variable} ${fraunces.variable} ${montserrat.variable} font-sans antialiased`}
       >
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=AW-17999843147"
-          strategy="afterInteractive"
-        />
+        {LOAD_GOOGLE_TAG && (
+          <>
+            <Script
+              src="https://www.googletagmanager.com/gtag/js?id=AW-17999843147"
+              strategy="afterInteractive"
+            />
 
-        <Script id="google-ads-tag" strategy="afterInteractive">
-          {`
+            <Script id="google-ads-tag" strategy="afterInteractive">
+              {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'AW-17999843147');
           `}
-        </Script>
+            </Script>
+          </>
+        )}
 
         <PhoneClickTracking />
 
         <Header />
 
-        {children}
+        <div id="main">{children}</div>
 
         <Footer />
+
+        <MobileActionBar />
 
         <Analytics />
       </body>
