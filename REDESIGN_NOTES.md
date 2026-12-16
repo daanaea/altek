@@ -110,6 +110,15 @@ Ads-managed Tag Manager account, then send the G- measurement ID.
      Insurance claims on the site must be re-checked after 2027-09-14 (renewal).
   7. CSLB licensing/advertising rules: owner doesn't know → keep wording conservative; owner to verify before launch
      (esp. roof/large jobs). Pre-launch TODO.
+- 2026-12-16 Cities (from owner's own job statistics; revenue figures kept out of the repo on purpose):
+  10 city pages, ranked by number of jobs: Irvine (by far #1), Lake Forest + Foothill Ranch, Mission Viejo, Laguna Beach,
+  Coto de Caza + Trabuco Canyon (highest average ticket), Newport Beach, Laguna Niguel, Costa Mesa, Rancho Santa Margarita, Dana Point.
+  Owner travels to practically all of Orange County; far cities depend on job size → copy: serve all of OC, farther cities "call or text us
+  about your project". Tustin, Ladera Ranch, Huntington Beach etc. go to the general list only.
+  Owner's stats show ~330 jobs total across ~40 cities — candidate for a real counter ("300+ jobs") ONLY after owner confirms
+  the number and the time period.
+- 2026-12-16 Reviews: show Google reviews verbatim INCLUDING ones that mention "Al" (owner's choice).
+- Stage 3 complete (pending only the counter question).
 
 ## Next
-- Owner: confirm city list (Q3) and the "Al" in reviews question. Then Stage 4 (design system + 2 hero variants).
+- Stage 4: design system + 2 hero variants of the home page in Vercel Preview — after owner's go.
