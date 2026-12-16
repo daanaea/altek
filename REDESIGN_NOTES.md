@@ -40,6 +40,19 @@ Facts found:
 - Build: `npm run build` OK from OneDrive (only `<img>` lint warnings). Note: never run `npm ci` while another node process holds sharp's DLL (EPERM).
 - Gallery: 508 images in blob map, 90 of them are root-level orphans not shown on site. ~250 photos on E: not yet on site. See table in chat / json.
 
+### 2026-12-15 — Stage 2 research (done, awaiting owner review)
+Screenshots (local): `_audit/research/` (`_sheet-desktop.jpg`, `_sheet-mobile.jpg`, per-site first screens).
+Sites studied: mrhandyman.com, acehandymanservices.com, handymanconnection.com, besthandymanboston.com, myhandymanla.com,
+blockrenovation.com, seapointe.com (OC), studio-mcgee.com, jacksondesignandremodeling.com,
+pda.archi (Awwwards SOTD 2026-12-05), santalarch.com (SOTD 2026-11-15), zzdp.nl (Honorable Mention 2026-11-11).
+Proposed 15 decisions (see chat report): real-photo hero + result headline + Call/Text-a-photo CTAs; honest sourced trust row;
+sticky header phone + mobile bottom bar; short form (email optional, photos); services hub + page per service; city pages for
+affluent nearby cities; numbered process; project cards (photo/type/city) + before/after slider + filters + load more;
+restrained premium look (whitespace, navy + logo orange, warm neutrals); static verbatim Google reviews; CSS-light motion;
+separate path for property managers/commercial; no popups.
+Open questions to owner: written estimate before work? "on my way" texts? any workmanship warranty? does (949) 383-6108 receive SMS?
+property-manager specifics (invoicing, recurring work, COI on request)?
+
 ## Decisions
 - 2026-12-15 Owner: hero, service-card and gallery-cover images are MOSTLY AI-generated → redesign uses only
   real work photos from E:\ALTEK PRO\Photos\Gallery for anything presented as "our work". Generated images,
