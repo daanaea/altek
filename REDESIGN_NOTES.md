@@ -62,6 +62,11 @@ mobile sticky Call/Text/Estimate; 13-block home wireframe. Flagged CSLB licensin
 GA4: owner is setting it up through the existing Google tag (GT-573JLQ78 container with AW-17999843147); asked to upgrade the
 Ads-managed Tag Manager account, then send the G- measurement ID.
 
+- 2026-12-16 GA4 LIVE: measurement ID `G-2C3S22YQ8T` (stream "ALTEK PRO Website", stream id 16560751864), delivered through the
+  existing Google tag (container GT-573JLQ78, loaded via gtag/js?id=AW-17999843147). Verified: live site sends g/collect hits with
+  tid=G-2C3S22YQ8T plus Google Ads hits. No code change was needed. In redesign: keep the same gtag snippet (AW id); optionally add
+  explicit `gtag('config','G-2C3S22YQ8T')`; add GA4 events for call/text/form. Next owner step: link GA4 ⇄ Google Ads.
+
 ## Decisions
 - 2026-12-15 Owner: hero, service-card and gallery-cover images are MOSTLY AI-generated → redesign uses only
   real work photos from E:\ALTEK PRO\Photos\Gallery for anything presented as "our work". Generated images,
