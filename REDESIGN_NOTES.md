@@ -41,7 +41,24 @@ Facts found:
 - Gallery: 508 images in blob map, 90 of them are root-level orphans not shown on site. ~250 photos on E: not yet on site. See table in chat / json.
 
 ## Decisions
-- (none yet)
+- 2026-12-15 Owner: hero, service-card and gallery-cover images are MOSTLY AI-generated → redesign uses only
+  real work photos from E:\ALTEK PRO\Photos\Gallery for anything presented as "our work". Generated images,
+  if kept at all, only as neutral decoration, never labeled as projects.
+- 2026-12-15 Owner confirmed TRUE: "Free Estimates", "Fast Response", hours Mon–Sun 8 AM–8 PM.
+  Also confirmed earlier: insurance General Liability $1M per occurrence / $2M aggregate. NOT confirmed: "licensed".
+- 2026-12-15 GA4: owner has none, wants it. Owner must create the GA4 property (Claude cannot create accounts);
+  then add tag G-XXXX alongside existing AW tag, link GA4 ⇄ Google Ads.
+- 2026-12-15 Junk removed (commit 2fe7bff + untracked deletes): root `how --name-status…` (git log dump),
+  `project-structure.txt` (Windows tree dump), `public/images/gallery-backup/` (pre-compression copies, still in git history + originals on E:),
+  `lib/blob-urls.json.bak`. The 9 git-ignored `*.backup.tsx` files were NOT on GitHub, so they were moved
+  (not deleted) to `_audit/old-backup-files/`.
+- October landing pages (branch `local-work-oct-2026`): owner doesn't remember details. They are one-page
+  Google-Ads-style landings for drywall & exterior wood repair with real before/after photos, 3-step process,
+  form, sticky Call/Text bar, own OG JPGs. Never went live (404) → no redirects needed. Plan: reuse structure/copy
+  as the base for the new service pages. DO NOT reuse `lib/reviews-data.ts` from that branch: review texts there are
+  paraphrased, not verbatim (e.g. C. Edward Buffington) and some names can't be verified — use only live Google
+  Places reviews (verbatim, with links) + Yelp link.
+- Service areas: owner wants all nearby cities to Irvine, prioritizing affluent ones. Proposed list to confirm in Stage 3.
 
 ## Next
-- Owner answers to stage-1 questions, then Stage 2 (research of reference sites).
+- Owner's go for Stage 2 (research of reference sites); owner to create GA4 property and send Measurement ID.
