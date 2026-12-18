@@ -130,7 +130,7 @@ Ads-managed Tag Manager account, then send the G- measurement ID.
   - Google tag (AW + GA4) now loads only when NODE_ENV=production and VERCEL_ENV!=preview → production unchanged, preview clicks
     don't create fake conversions. Verified locally: gtag loads, GA4 G-2C3S22YQ8T hits, call conversion nqbZCNGfjqgcEMue_4ZD fires on tel click.
   - ContactForm unchanged except submit button colors (contrast). Form conversion code untouched.
-  - All home copy is DRAFT → goes to owner as a table in Stage 6. Flag: form success text says "reply within 24 hours" (not confirmed).
+  - All home copy is DRAFT → goes to owner as a table in Stage 6. Form success text "reply within 24 hours" — confirmed true by owner 2026-12-17.
   - Roof card kept, wording neutral — owner still to check CSLB rules before launch.
 - 2026-12-17 Design direction rework (uncommitted at time of writing):
   - Owner: first design "looks like a real-estate site"; sketch 1 "workshop" (/preview/workshop, Archivo condensed) = "too ordinary/cheap" → rejected.
@@ -147,7 +147,7 @@ Ads-managed Tag Manager account, then send the G- measurement ID.
   - 14 before/after pairs approved for use; owner OK to show both commercial jobs (fence, restaurant). Cities (owner):
     A kitchen cabinets — Irvine; B kitchen ceiling — Dana Point; C hallway ceiling — Lake Forest; D bathtub — Irvine; E bathroom wall — Irvine;
     F/G/H balcony rebuild, post, joists — Mission Viejo (one job, same dates); I front door — Laguna Beach; J side gate — Newport Beach;
-    K exterior stairs — city unknown; L exterior door — Coto de Caza; M commercial fence — Laguna Beach; N restaurant pendants — Newport Beach.
+    K exterior stairs — Los Angeles (outside OC); L exterior door — Coto de Caza; M commercial fence — Laguna Beach; N restaurant pendants — Newport Beach.
   - Processed → `assets/work/<service>-<city>-before|after.webp` (+ `-sm` 600px): max 1200px wide, WebP q74, no EXIF/GPS,
     auto-orient, light auto-levels only (no retouching of the work). Blurred: house number (I), fridge photos/magnets (B), bins + toys (J),
     signs/banner/car (M). Person cropped out (N after). Pair A aligned (after scaled 1.158) → only pair suitable for a drag slider;
@@ -157,5 +157,5 @@ Ads-managed Tag Manager account, then send the G- measurement ID.
 - Owner approves design direction (sketch 2 "studio" or changes). Then build the full home in that style with the 14 pairs as proof;
   remove rejected sketches (workshop, hero-b) after owner OK.
 - Owner OK to remove the 7 doubtful photos from the live gallery (production change).
-- Ask owner: whether "reply within 24 hours" is true (ContactForm.tsx success text + lib/email.ts); city for pair K.
+- 2026-12-17 Owner confirmed: we always reply within 24 hours → keep "reply within 24 hours" in form success text and emails.
 - Stage 5: animations (Framer Motion), before/after polish, gallery masonry + lightbox.
