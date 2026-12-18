@@ -2,7 +2,7 @@ import Image from "next/image";
 import { LuMessageSquareText, LuPhone } from "react-icons/lu";
 import heroSm from "@/assets/home/hero-exterior-portico-sm.webp";
 import kitchen from "@/assets/home/cabinet-refinishing.webp";
-import deck from "@/assets/home/project-deck.webp";
+import deck from "@/assets/work/balcony-rebuild-mission-viejo-after.webp";
 import Button from "@/components/site/Button";
 import TrackedLink from "@/components/site/TrackedLink";
 import { SITE } from "@/lib/site";
@@ -67,7 +67,7 @@ export default function HeroB({ rating }: { rating: Rating }) {
             <Image src={kitchen} alt="Kitchen cabinets refinished in white" fill placeholder="blur" sizes="(min-width: 1024px) 20vw, 40vw" className="object-cover" />
           </div>
           <div className="relative col-span-2 row-span-3 overflow-hidden rounded-card shadow-card">
-            <Image src={deck} alt="New hardwood deck stairs with cable railing" fill placeholder="blur" sizes="(min-width: 1024px) 20vw, 40vw" className="object-cover" />
+            <Image src={deck} alt="Rebuilt second-floor balcony with new white railing" fill placeholder="blur" sizes="(min-width: 1024px) 20vw, 40vw" className="object-cover" />
           </div>
           <p className="absolute -bottom-4 left-4 rounded-full bg-white px-4 py-2 text-small font-medium text-navy-800 shadow-card">
             Real Altek Pro jobs — no stock photos

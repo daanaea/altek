@@ -19,7 +19,7 @@ const NAV = [
  * Pages whose first screen is a full-bleed dark photo: the header starts
  * transparent there and turns solid on scroll. Everywhere else it is solid.
  */
-const DARK_HERO_PATHS = new Set(["/"]);
+const DARK_HERO_PATHS = new Set(["/", "/preview/studio"]);
 
 export default function Header() {
   const pathname = usePathname();

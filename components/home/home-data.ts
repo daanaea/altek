@@ -15,7 +15,7 @@ import handyman from "@/assets/home/handyman-repairs.webp";
 import pInterior from "@/assets/home/project-interior.webp";
 import pGazebo from "@/assets/home/project-gazebo.webp";
 import pExtDoor from "@/assets/home/project-exterior-door.webp";
-import pDeck from "@/assets/home/project-deck.webp";
+import pDeck from "@/assets/work/balcony-rebuild-mission-viejo-after.webp";
 import pShutters from "@/assets/home/project-shutters.webp";
 import pDeckPaint from "@/assets/home/project-deck-paint.webp";
 
@@ -49,7 +49,7 @@ export const PROJECTS: HomeProject[] = [
   { type: "Exterior door & trim", image: pExtDoor, alt: "Cedar shingle cottage with a refinished black front door", href: "/gallery/exterior-painting" },
   { type: "Gazebo build", image: pGazebo, alt: "New wooden gazebo on a concrete pad", href: "/gallery/outdoor-projects" },
   { type: "Interior repaint", image: pInterior, alt: "Bright repainted bedroom with new trim paint", href: "/gallery/interior-painting" },
-  { type: "Deck & stairs", image: pDeck, alt: "Hardwood deck stairs with cable railing", href: "/gallery/outdoor-projects" },
+  { type: "Balcony rebuild", image: pDeck, alt: "Rebuilt second-floor balcony with new white railing", href: "/gallery/wood-repair-restoration" },
   { type: "Shutters & window trim", image: pShutters, alt: "Green painted shutters around an arched window", href: "/gallery/exterior-painting" },
   { type: "Deck coating & railing", image: pDeckPaint, alt: "Painted balcony deck with white railing", href: "/gallery/exterior-painting" },
 ];

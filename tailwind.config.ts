@@ -63,6 +63,9 @@ const config: Config = {
         sans: ["var(--font-inter)", "system-ui", "sans-serif"],
         display: ["var(--font-display)", "Georgia", "serif"],
         montserrat: ["var(--font-montserrat)", "system-ui", "sans-serif"],
+        work: ["var(--font-work)", "system-ui", "sans-serif"],
+        studio: ["var(--font-studio)", "system-ui", "sans-serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },
       fontSize: {
         // 5-step scale: display / h2 / h3 / lead / body (+ small)

@@ -132,8 +132,30 @@ Ads-managed Tag Manager account, then send the G- measurement ID.
   - ContactForm unchanged except submit button colors (contrast). Form conversion code untouched.
   - All home copy is DRAFT → goes to owner as a table in Stage 6. Flag: form success text says "reply within 24 hours" (not confirmed).
   - Roof card kept, wording neutral — owner still to check CSLB rules before launch.
+- 2026-12-17 Design direction rework (uncommitted at time of writing):
+  - Owner: first design "looks like a real-estate site"; sketch 1 "workshop" (/preview/workshop, Archivo condensed) = "too ordinary/cheap" → rejected.
+  - Sketch 2 "studio" (/preview/studio: Geist + Geist Mono, dark ink hero, editorial numbered services index) shown; NOT yet approved.
+    Header DARK_HERO_PATHS includes "/preview/studio" (sketch only).
+  - Proof > decoration: the site must convince through real before/after, close-ups, verbatim reviews, confirmed process.
+- 2026-12-17 Owner photo dump: 3 iCloud zips on E:\ALTEK PRO\Photos (read-only; copies extracted to the session scratchpad,
+  2,366 unique photos reviewed). Excluded: personal photos, screenshots of messages, photos with people's faces.
+  - Owner: photos of doubtful origin must NOT be used (East-coast-looking jobs, other company's BEFORE/AFTER collages, luxury bathroom,
+    deck build with cable railing, desert pergola). The deck (`assets/home/project-deck.webp`) was one of them → replaced in all
+    sketches by the Mission Viejo balcony photo. 7 such photos are LIVE in the current site gallery (blob): outdoor-projects/11,
+    exterior-painting/09, 15, 16, kitchen-updates-cabinet-refinishing/07, 09, tv-mounting-wall-installations/09
+    (sheet `_audit/stage4/live-gallery-doubtful.jpg`). Removal from production needs owner's OK (asked 2026-12-17).
+  - 14 before/after pairs approved for use; owner OK to show both commercial jobs (fence, restaurant). Cities (owner):
+    A kitchen cabinets — Irvine; B kitchen ceiling — Dana Point; C hallway ceiling — Lake Forest; D bathtub — Irvine; E bathroom wall — Irvine;
+    F/G/H balcony rebuild, post, joists — Mission Viejo (one job, same dates); I front door — Laguna Beach; J side gate — Newport Beach;
+    K exterior stairs — city unknown; L exterior door — Coto de Caza; M commercial fence — Laguna Beach; N restaurant pendants — Newport Beach.
+  - Processed → `assets/work/<service>-<city>-before|after.webp` (+ `-sm` 600px): max 1200px wide, WebP q74, no EXIF/GPS,
+    auto-orient, light auto-levels only (no retouching of the work). Blurred: house number (I), fridge photos/magnets (B), bins + toys (J),
+    signs/banner/car (M). Person cropped out (N after). Pair A aligned (after scaled 1.158) → only pair suitable for a drag slider;
+    others are different angles → show side by side, not as a slider. Sheet: `_audit/stage4/pairs-processed.jpg`.
 
 ## Next
-- Owner picks Hero A or B (and comments on the design). Then remove the unused variant and /preview/hero-b.
+- Owner approves design direction (sketch 2 "studio" or changes). Then build the full home in that style with the 14 pairs as proof;
+  remove rejected sketches (workshop, hero-b) after owner OK.
+- Owner OK to remove the 7 doubtful photos from the live gallery (production change).
+- Ask owner: whether "reply within 24 hours" is true (ContactForm.tsx success text + lib/email.ts); city for pair K.
 - Stage 5: animations (Framer Motion), before/after polish, gallery masonry + lightbox.
-- Ask owner: cities for project photos; whether "reply within 24 hours" is OK.
