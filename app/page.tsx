@@ -1,5 +1,5 @@
-import HomePage from "@/components/home/HomePage";
+import StudioHome from "@/components/home/studio/StudioHome";
 
 export default function Page() {
-  return <HomePage hero="a" />;
+  return <StudioHome />;
 }

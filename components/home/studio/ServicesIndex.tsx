@@ -3,13 +3,13 @@ import Link from "next/link";
 import { LuArrowUpRight } from "react-icons/lu";
 import { SERVICES } from "../home-data";
 
-/** SKETCH v2 — services as an editorial index; photo appears on hover (desktop), small thumb on phones. */
+/** services as an editorial index; photo appears on hover (desktop), small thumb on phones. */
 export default function ServicesIndex() {
   return (
     <section className="bg-sand-50 py-20 sm:py-28">
       <div className="mx-auto grid max-w-site gap-10 px-5 sm:px-8 lg:grid-cols-12 lg:px-10">
         <div className="lg:col-span-4">
-          <p className="font-mono text-[12px] uppercase tracking-[0.18em] text-muted">Services</p>
+          <p className="flex items-center gap-3 font-mono text-[12px] uppercase tracking-[0.18em] text-muted"><span className="text-ember-700">01</span>Services</p>
           <h2 className="mt-4 font-studio text-[clamp(2.25rem,4.4vw,3.75rem)] font-medium leading-[1] tracking-[-0.04em] text-ink">
             One call for the whole list.
           </h2>

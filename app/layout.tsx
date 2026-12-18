@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Fraunces, Inter, Montserrat } from "next/font/google";
+import { Geist, Geist_Mono, Montserrat } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SITE_URL } from "@/lib/constants";
 import Header from "@/components/layout/Header";
@@ -9,17 +9,16 @@ import PhoneClickTracking from "@/components/PhoneClickTracking";
 import MobileActionBar from "@/components/site/MobileActionBar";
 import "./globals.css";
 
-const inter = Inter({
+const geist = Geist({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-studio",
   display: "swap",
 });
 
-const fraunces = Fraunces({
+const geistMono = Geist_Mono({
   subsets: ["latin"],
-  variable: "--font-display",
+  variable: "--font-mono",
   display: "swap",
-  axes: ["opsz", "SOFT"],
 });
 
 const montserrat = Montserrat({
@@ -123,7 +122,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body
-        className={`${inter.variable} ${fraunces.variable} ${montserrat.variable} font-sans antialiased`}
+        className={`${geist.variable} ${geistMono.variable} ${montserrat.variable} font-sans antialiased`}
       >
         {LOAD_GOOGLE_TAG && (
           <>

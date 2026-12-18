@@ -1,18 +1,18 @@
 import Image from "next/image";
 import { LuArrowRight } from "react-icons/lu";
 import balcony from "@/assets/work/balcony-rebuild-mission-viejo-after.webp";
-import door from "@/assets/home/project-exterior-door.webp";
-import shutters from "@/assets/home/project-shutters.webp";
+import kitchen from "@/assets/work/kitchen-cabinet-painting-irvine-after.webp";
+import door from "@/assets/work/front-door-replacement-laguna-beach-after.webp";
 import TrackedLink from "@/components/site/TrackedLink";
 import { SITE } from "@/lib/site";
 
 const WORK = [
-  { img: balcony, label: "Balcony rebuild", alt: "Rebuilt second-floor balcony with new white railing and post in Mission Viejo", pos: "object-[50%_40%]" },
-  { img: door, label: "Entry door", alt: "Dark wood entry door with diamond window in a shingle wall", pos: "object-center" },
-  { img: shutters, label: "Shutters & trim", alt: "Freshly painted sage-green shutters beside white windows", pos: "object-center" },
+  { img: kitchen, label: "Kitchen cabinets · Irvine", alt: "Kitchen in Irvine with cabinets painted white", pos: "object-[50%_45%]" },
+  { img: door, label: "Entry door · Laguna Beach", alt: "Shingle cottage in Laguna Beach with a dark finished entry door", pos: "object-[50%_60%]" },
+  { img: balcony, label: "Balcony · Mission Viejo", alt: "Rebuilt second-floor balcony with new white railing in Mission Viejo", pos: "object-[50%_40%]" },
 ];
 
-/** SKETCH v2 — editorial, restrained: type + real work, one accent. */
+/** Home hero (studio direction, approved 2026-12-17): type + our own work, one accent. */
 export default function HeroStudio() {
   return (
     <section className="relative bg-ink pb-10 pt-28 text-sand-50 sm:pt-36 lg:pb-14">
@@ -60,7 +60,7 @@ export default function HeroStudio() {
             <li key={w.label} className={i === 2 ? "hidden sm:block" : ""}>
               <figure>
                 <div className="relative aspect-[4/5] overflow-hidden rounded-[4px] bg-navy-900 sm:aspect-auto sm:h-[clamp(240px,32vw,440px)]">
-                  <Image src={w.img} alt={w.alt} fill placeholder="blur" sizes="(min-width:640px) 40vw, 60vw" className={`object-cover ${w.pos}`} />
+                  <Image src={w.img} alt={w.alt} fill placeholder="blur" priority={i === 0} sizes="(min-width:640px) 40vw, 60vw" className={`object-cover ${w.pos}`} />
                 </div>
                 <figcaption className="mt-3 flex items-baseline gap-3 font-mono text-[11px] uppercase tracking-[0.16em] text-sand-300/70">
                   <span className="text-ember-400">{String(i + 1).padStart(2, "0")}</span>

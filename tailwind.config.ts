@@ -60,8 +60,8 @@ const config: Config = {
         muted: "#55606E",
       },
       fontFamily: {
-        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
-        display: ["var(--font-display)", "Georgia", "serif"],
+        sans: ["var(--font-studio)", "system-ui", "sans-serif"],
+        display: ["var(--font-studio)", "system-ui", "sans-serif"],
         montserrat: ["var(--font-montserrat)", "system-ui", "sans-serif"],
         work: ["var(--font-work)", "system-ui", "sans-serif"],
         studio: ["var(--font-studio)", "system-ui", "sans-serif"],

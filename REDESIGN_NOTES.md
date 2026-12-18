@@ -159,3 +159,12 @@ Ads-managed Tag Manager account, then send the G- measurement ID.
 - Owner OK to remove the 7 doubtful photos from the live gallery (production change).
 - 2026-12-17 Owner confirmed: we always reply within 24 hours → keep "reply within 24 hours" in form success text and emails.
 - Stage 5: animations (Framer Motion), before/after polish, gallery masonry + lightbox.
+- 2026-12-17 Owner APPROVED design direction "studio" (sketch 2). Built the full home on it (components/home/studio/*, app/page.tsx → StudioHome):
+  hero (3 processed after-photos with cities) → 01 services index → 02 our work (aligned kitchen slider + 6 side-by-side pairs)
+  → 03 balcony case Mission Viejo (post/joists/balcony) → 04 how we work (steps + confirmed standards) → 05 Google reviews verbatim
+  → 06 property managers & business (restaurant + fence) → 07 areas → 08 FAQ → 09 contact (ContactForm unchanged).
+  Site-wide fonts: Geist (sans + display) and Geist Mono; Inter and Fraunces removed. /preview/studio now redirects to "/".
+  Verified locally: gtag + GA4 hits, call conversion fires on tel click, form present, 1 h1, no horizontal overflow at 390/1440.
+  Reviews don't render locally (no Places key in .env); they do on Vercel. All copy is DRAFT → Stage 6 table.
+  Disk C: was full (build failed with ENOSPC); freed by deleting the session's own temp copy of the iCloud photos (originals on E:).
+  Old home blocks (HeroA/HeroB/etc.), /preview/hero-b and /preview/workshop are unused now — delete only after owner OK.
